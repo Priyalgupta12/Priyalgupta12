@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=220&section=header&text=Priyal%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36" alt="Priyal Gupta profile header" />
-
-<p><strong>Turning ideas into intelligent solutions with code, AI, and creativity. 🤖💻</strong></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=260&section=header&text=Priyal%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Turning%20ideas%20into%20intelligent%20solutions%20with%20code%2C%20AI%2C%20and%20creativity.%20🤖💻&descSize=18&descAlignY=56&descAlign=50" alt="Priyal Gupta — Turning ideas into intelligent solutions with code, AI, and creativity" />
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=7C3AED&center=true&vCenter=true&width=900&height=45&lines=Software+Engineer;Python+Developer;AI%2FML+%26+Generative+AI+Enthusiast;Building+useful%2C+intelligent+software" alt="Typing introduction" />
 
