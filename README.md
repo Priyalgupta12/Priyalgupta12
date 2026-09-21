@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=260&section=header&text=Priyal%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Turning%20ideas%20into%20intelligent%20solutions%20with%20code%2C%20AI%2C%20and%20creativity.%20🤖💻&descSize=18&descAlignY=56&descAlign=50" alt="Priyal Gupta — Turning ideas into intelligent solutions with code, AI, and creativity" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=260&section=header&text=Priyal%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Turning%20ideas%20into%20intelligent%20solutions%20with%20code%2C%20AI%2C%20and%20creativity.%20%F0%9F%A4%96%F0%9F%92%BB&descSize=18&descAlignY=56&descAlign=50" alt="Priyal Gupta — Turning ideas into intelligent solutions with code, AI, and creativity" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=7C3AED&center=true&vCenter=true&width=900&height=45&lines=Software+Engineer;Python+Developer;AI%2FML+%26+Generative+AI+Enthusiast;Building+useful%2C+intelligent+software" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=7C3AED&center=true&vCenter=true&width=900&height=45&lines=Software+Engineer;Python+Developer;AI%2FML+%26+Generative+AI+Enthusiast;Building+useful%2C+intelligent+software" alt="Software Engineer, Python Developer, and AI/ML enthusiast" />
 
 <p>
-  <a href="https://github.com/Priyalgupta12"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/priyal-gupta-7807832a4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Priyalgupta12"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <a href="https://www.linkedin.com/in/priyal-gupta-7807832a4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
   <img src="https://komarev.com/ghpvc/?username=Priyalgupta12&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
@@ -28,10 +28,10 @@ I'm **Priyal Gupta**, a Computer Science Engineering graduate and software engin
 
 ## 🛠️ Tech Stack
 
-### Languages & Data
+### Languages & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,linux,vscode&perline=8" alt="Python, MySQL, Git, GitHub, Linux, and VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,linux,vscode&perline=8" alt="Python, MySQL, Git, GitHub, Linux, and Visual Studio Code" />
 </p>
 
 ### Focus Areas
@@ -50,15 +50,15 @@ I'm **Priyal Gupta**, a Computer Science Engineering graduate and software engin
 <div align="center">
 
 <a href="https://github.com/Priyalgupta12">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Priyalgupta12&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="Priyal's GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Priyalgupta12&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="Priyal Gupta's GitHub statistics" />
 </a>
 <a href="https://github.com/Priyalgupta12">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyalgupta12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Priyal's most used languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyalgupta12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=Jupyter%20Notebook" alt="Priyal Gupta's most used programming languages" />
 </a>
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=Priyalgupta12&theme=tokyonight&hide_border=true" alt="Priyal's GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Priyalgupta12&theme=tokyonight&hide_border=true" alt="Priyal Gupta's GitHub contribution streak" />
 
 </div>
 
