@@ -62,11 +62,23 @@ I'm **Priyal Gupta**, a Computer Science Engineering graduate and software engin
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=Priyalgupta12&theme=tokyonight&hide_border=true" alt="Priyal Gupta's GitHub contribution streak" />
+<img height="170" src="https://streak-stats.demolab.com?user=Priyalgupta12&theme=tokyonight&hide_border=true" alt="Priyal Gupta's GitHub contribution streak" />
 
 </div>
 
 View my [repositories](https://github.com/Priyalgupta12?tab=repositories) or [contribution activity](https://github.com/Priyalgupta12) if a stats card is unavailable.
+
+## 🕸️ Contribution Graph
+
+<div align="center">
+
+<a href="https://github.com/Priyalgupta12">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Priyalgupta12&theme=tokyo-night&hide_border=true&area=true" alt="Priyal Gupta's GitHub contribution activity graph" />
+</a>
+
+</div>
+
+Explore my [repositories](https://github.com/Priyalgupta12?tab=repositories) to see what I'm building.
 
 ## 🏆 Highlights
 
