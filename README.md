@@ -51,7 +51,22 @@ I'm **Priyal Gupta**, a Computer Science Engineering graduate and software engin
 
 ## 📊 GitHub Activity
 
-Explore my [repositories](https://github.com/Priyalgupta12?tab=repositories) and [contribution activity](https://github.com/Priyalgupta12).
+<div align="center">
+
+<a href="https://github.com/Priyalgupta12">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Priyalgupta12&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="Priyal Gupta's GitHub statistics" />
+</a>
+<a href="https://github.com/Priyalgupta12">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyalgupta12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=Jupyter%20Notebook" alt="Priyal Gupta's most used programming languages" />
+</a>
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=Priyalgupta12&theme=tokyonight&hide_border=true" alt="Priyal Gupta's GitHub contribution streak" />
+
+</div>
+
+View my [repositories](https://github.com/Priyalgupta12?tab=repositories) or [contribution activity](https://github.com/Priyalgupta12) if a stats card is unavailable.
 
 ## 🏆 Highlights
 
