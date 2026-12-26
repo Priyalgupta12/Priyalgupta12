@@ -1,100 +1,184 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=260&section=header&text=Priyal%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Turning%20ideas%20into%20intelligent%20solutions%20with%20code%2C%20AI%2C%20and%20creativity.%20%F0%9F%A4%96%F0%9F%92%BB&descSize=18&descAlignY=56&descAlign=50" alt="Priyal Gupta — Turning ideas into intelligent solutions with code, AI, and creativity" />
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=7C3AED&center=true&vCenter=true&width=900&height=45&lines=Software+Engineer;Python+Developer;AI%2FML+%26+Generative+AI+Enthusiast;Building+useful%2C+intelligent+software" alt="Software Engineer, Python Developer, and AI/ML enthusiast" />
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,35:2563EB,72:7C3AED,100:14F195&height=220&section=header&text=Priyal%20Gupta&fontSize=44&fontColor=F8FAFC&fontAlignY=38&animation=fadeIn" alt="Priyal Gupta — Software Engineer" width="100%" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=14F195&center=true&vCenter=true&width=850&height=45&lines=Software+Engineer+%26+Python+Developer;AI%2FML+%26+Generative+AI;Building+practical%2C+intelligent+solutions" alt="Software Engineer, Python Developer, and AI/ML enthusiast" />
+  <br /><br />
 <p>
   <a href="https://github.com/Priyalgupta12"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-  <a href="https://www.linkedin.com/in/priyal-gupta-7807832a4/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+  <a href="https://www.linkedin.com/in/priyal-gupta-7807832a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+  <a href="mailto:priyalgupta8829@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=Priyalgupta12&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
-
+  <strong>🟢 Open to Software Engineer and Developer opportunities</strong>
 </div>
 
 ---
 
-## 👋 About Me
+## ✦ About Me
 
-I'm **Priyal Gupta**, a Computer Science Engineering graduate and software engineer focused on building practical solutions with **Python, artificial intelligence, machine learning, and generative AI**.
+I’m a **Computer Science Engineering graduate** based in **Indore, Madhya Pradesh**, with hands-on experience building full-stack and AI-driven applications using **Python, SQL, REST APIs, and modern web technologies**.
 
-- 🐍 Developing clean, maintainable applications with Python
-- 🤖 Exploring AI/ML workflows and generative AI applications
-- 🧠 Interested in turning complex problems into simple, useful products
-- 📚 Continuously learning, experimenting, and improving as an engineer
-- 💬 Open to conversations about Python, AI/ML, and software development
+I enjoy turning ideas into practical solutions. I have a strong foundation in data structures, object-oriented programming, database design, and secure application development, and I’m eager to write clean, scalable code for real-world software products.
 
-> *Build with curiosity. Improve with consistency. Deliver with purpose.*
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⌘ My approach</h3>
+      Learn deeply<br />Build clearly<br />Improve consistently
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Core strengths</h3>
+      Python · SQL · REST APIs · OOP · DBMS<br />
+      Machine Learning · Generative AI · Agentic AI<br />
+      Problem solving · Team collaboration
+    </td>
+  </tr>
+</table>
 
-## 🎓 Education
+<details>
+  <summary><strong>Peek at my developer profile</strong></summary>
 
-**Computer Science Engineering** — Graduate
+```python
+class PriyalGupta:
+    role = "Software Engineer"
+    focus = ["Python", "SQL", "REST APIs", "AI/ML", "Generative AI"]
+    mindset = "Build with curiosity, improve with consistency"
+```
 
-## 🛠️ Tech Stack
+</details>
 
-### Languages & Tools
+---
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,linux,vscode&perline=8" alt="Python, MySQL, Git, GitHub, Linux, and Visual Studio Code" />
+## ⟡ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,html,git,github,androidstudio,vscode,postman&perline=8" alt="Python, MySQL, HTML, Git, GitHub, Android Studio, VS Code, and Postman" />
 </p>
 
-### Focus Areas
+<table>
+  <tr><td><strong>Languages</strong></td><td>Python, SQL</td></tr>
+  <tr><td><strong>Web &amp; APIs</strong></td><td>HTML, REST APIs, HTTP/HTTPS</td></tr>
+  <tr><td><strong>AI &amp; ML</strong></td><td>Machine Learning, Generative AI, Agentic AI, Data Preprocessing</td></tr>
+  <tr><td><strong>Databases &amp; CS</strong></td><td>DBMS, OOP, Data Structures &amp; Algorithms fundamentals</td></tr>
+  <tr><td><strong>Tools &amp; Platforms</strong></td><td>GitHub, Android Studio, Gemini API, Postman</td></tr>
+  <tr><td><strong>Security</strong></td><td>TCP/IP, Authentication &amp; Authorization, Secure Coding Fundamentals</td></tr>
+</table>
 
-`Python` · `Artificial Intelligence` · `Machine Learning` · `Generative AI` · `Data & SQL` · `Automation` · `Software Engineering`
+---
 
-## 🚀 What I'm Working Toward
+## ⟡ Featured Projects
 
-- Creating reliable Python tools and applications that solve real problems
-- Building a stronger foundation in machine learning and modern AI systems
-- Learning best practices for scalable, testable, and maintainable software
-- Sharing projects and lessons learned through open-source development
+### 🍽️ Image-to-Recipe Generation System — RecipeHub
 
-## 📊 GitHub Activity
+Built an image-to-recipe generation system using an InverseCooking-based model trained on the Recipe1M dataset.
+
+- Integrated ingredient and instruction vocabularies for structured recipe decoding
+- Deployed the model for real-time predictions
+- Developed a cross-platform Android application with Gemini API chatbot integration
+- **Team size:** 3
+
+### 🎓 Vidyadham Portal
+
+Developed a full-stack educational management web application using the MERN stack.
+
+- Implemented secure authentication and role-based dashboards
+- Built responsive UI, backend REST APIs, and database integration
+- Enabled digital management of academic information, resources, and communication
+- **Team size:** 1
+
+---
+
+## ⟡ What I’m Focused On
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>🔭 Building</strong><br />Full-stack and AI-driven applications</td>
+    <td width="50%" valign="top"><strong>🌱 Learning</strong><br />Modern AI systems and scalable software engineering</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>🧪 Improving</strong><br />Clean code, testing, and maintainable architecture</td>
+    <td width="50%" valign="top"><strong>🎯 Working toward</strong><br />Becoming a dependable software engineer</td>
+  </tr>
+</table>
+
+Interested in **Software Development, Artificial Intelligence, Machine Learning, Generative AI, and Data Science**.
+
+---
+
+## ⟡ Experience
+
+**Google AI/ML Intern — Core Engineering** · June 2025 – July 2025
+
+- Completed an AI/ML internship under Google Developers
+- Worked with machine learning workflows, data preprocessing, and model evaluation
+- Applied practical software problem-solving skills to engineering tasks
+
+---
+
+## ⟡ GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Priyalgupta12&show_icons=true&hide_border=true&bg_color=0D1117&title_color=14F195&icon_color=7C3AED&text_color=C9D1D9&ring_color=14F195" alt="Priyal Gupta's GitHub statistics" height="175" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyalgupta12&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=14F195&text_color=C9D1D9" alt="Priyal Gupta's most used programming languages" height="175" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Priyalgupta12&hide_border=true&background=0D1117&ring=7C3AED&fire=14F195&currStreakLabel=14F195&sideLabels=C9D1D9&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=8B949E" alt="Priyal Gupta's GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Priyalgupta12&theme=tokyo-night&hide_border=true&area=true" alt="Priyal Gupta's contribution activity graph" />
+</p>
+
+---
+
+## ⟡ Education
+
+<table>
+  <tr><td><strong>B.Tech. in Computer Science &amp; Engineering</strong></td><td>Medi-Caps University, Indore</td><td>2022–2026</td></tr>
+  <tr><td colspan="3">CGPA: <strong>7.89 / 10</strong></td></tr>
+  <tr><td><strong>Class XII</strong></td><td>St. John's Senior Secondary School, Jhalrapatan</td><td>2022</td></tr>
+  <tr><td colspan="3">Percentage: <strong>83.40%</strong></td></tr>
+  <tr><td><strong>Class X</strong></td><td>St. John's Senior Secondary School, Jhalrapatan</td><td>2020</td></tr>
+  <tr><td colspan="3">Percentage: <strong>80.83%</strong></td></tr>
+</table>
+
+---
+
+## ⟡ Certifications
+
+- ✅ **Deloitte Cyber Job Simulation**
+- ✅ **Tata Data Analytics Job Simulation**
+- ✅ **Simplilearn AI Agent Certification**
+
+---
+
+## ⟡ Beyond the Code
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>🤝 Strengths</strong><br />Problem solving · Analytical thinking<br />Communication · Team collaboration<br />Leadership · Adaptability</td>
+    <td width="50%" valign="top"><strong>🎵 Interests</strong><br />Music listening · Travelling · Reading books</td>
+  </tr>
+</table>
+
+---
+
+## ⟡ Let’s Connect
+
+I’m open to entry-level software engineering roles, collaborative projects, and learning opportunities in development and artificial intelligence.
+
+<p align="center">
+  <a href="https://github.com/Priyalgupta12"><img src="https://img.shields.io/badge/Connect_on_GitHub-0D1117?style=for-the-badge&logo=github&logoColor=14F195" alt="Connect on GitHub" /></a>
+  &nbsp;
+  <a href="mailto:priyalgupta8829@gmail.com"><img src="https://img.shields.io/badge/Send_Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Send Email" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/priyal-gupta-7807832a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
 <div align="center">
-
-<a href="https://github.com/Priyalgupta12">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Priyalgupta12&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="Priyal Gupta's GitHub statistics" />
-</a>
-<a href="https://github.com/Priyalgupta12">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyalgupta12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=Jupyter%20Notebook" alt="Priyal Gupta's most used programming languages" />
-</a>
-
-<br />
-
-<img height="170" src="https://streak-stats.demolab.com?user=Priyalgupta12&theme=tokyonight&hide_border=true" alt="Priyal Gupta's GitHub contribution streak" />
-
-</div>
-
-View my [repositories](https://github.com/Priyalgupta12?tab=repositories) or [contribution activity](https://github.com/Priyalgupta12) if a stats card is unavailable.
-
-## 🕸️ Contribution Graph
-
-<div align="center">
-
-<a href="https://github.com/Priyalgupta12">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Priyalgupta12&theme=tokyo-night&hide_border=true&area=true" alt="Priyal Gupta's GitHub contribution activity graph" />
-</a>
-
-</div>
-
-Explore my [repositories](https://github.com/Priyalgupta12?tab=repositories) to see what I'm building.
-
-## 🏆 Highlights
-
-See my latest work and projects on my [GitHub profile](https://github.com/Priyalgupta12).
-
-## 🤝 Let's Connect
-
-If you are interested in Python, AI/ML, generative AI, or building meaningful software, feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/priyal-gupta-7807832a4/) or explore my [repositories](https://github.com/Priyalgupta12?tab=repositories).
-
-<div align="center">
-
-<a href="https://github.com/Priyalgupta12?tab=followers"><img src="https://img.shields.io/github/followers/Priyalgupta12?style=flat-square&label=Follow%20on%20GitHub&color=7C3AED" alt="Follow Priyal on GitHub" /></a>
-<a href="https://github.com/Priyalgupta12?tab=repositories"><img src="https://img.shields.io/github/stars/Priyalgupta12?style=flat-square&label=Repository%20stars&color=2563EB" alt="Repository stars" /></a>
-
-<br /><br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2563EB&height=100&section=footer" alt="Profile footer" />
-
+  <em>“Build with curiosity, improve with consistency, and deliver with purpose.”</em>
+  <br /><br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14F195,50:7C3AED,100:090A1A&height=120&section=footer" alt="Profile footer" width="100%" />
 </div>
